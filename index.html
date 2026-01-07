@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css"></style>
+    <title>Revision Tracker</title>
+</head>
+<body>
+    <div class="title">
+        Revision Tracker
+    </div>
+    <div class="tools">
+        Tools
+        <div class="buttons">
+            <div class="leftButtons">
+                <button id="Add" class="button toolButton" onclick="add()">Add</button>
+                <div class="spacing"></div>
+                <button id="edit" class="button toolButton" onclick="edit()">Edit</button>
+            </div>
+            <div class="centreButtons">
+                <button id="delete" class="button toolButton" onclick="deleteItem()">Delete</button>
+            </div>
+            <div class="rightButtons">
+                <button id="download" class="button toolButton" onclick="download()">Download</button>
+                <div class="spacing"></div>
+                <button id="upload" class="button toolButton" onclick="upload()">Upload</button>
+            </div>
+        </div>
+        <div class="display">
+            <div class="inputs">
+                Module:
+                <br>
+                <input type="text" id="module" list="modules">
+                <datalist id="modules">
+                    <option value="AI 2">
+                    <option value="Functional Programming">
+                    <option value="Databases and Web Programming">
+                </datalist>
+            </div>
+            <div class="spacing"></div>
+            <div class="inputs">
+                Topic:
+                <br>
+                <input id="topic">
+            </div>
+            <div class="spacing"></div>
+            <div class="inputs">
+                Length (Time):
+                <br>
+                <input type="text" id="length" list="times">
+                <datalist id="times">
+                    <option value="1 hour"></option>
+                    <option value="2 hours"></option>
+                    <option value="3 hours"></option>
+                    <option value="4 hours"></option>
+                    <option value="5 hours"></option>
+                    <option value="6 hours"></option>
+                </datalist>
+            </div>
+            <div class="spacing"></div>
+            <div class="inputs">
+                Date:
+                <br>
+                <input id="date">
+            </div>
+            <div class="spacing"></div>
+            <div class="inputs">
+                <br>
+                <button class="button submitButton" onclick="submit()">Submit</button>
+            </div>
+            
+        </p>
+    </div>
+    <div class ="recent">
+        Recently Added
+        <p id="recentlyAdded"></p>
+    </div>
+</body>
+<script src="code.js"></script>
+</html>
